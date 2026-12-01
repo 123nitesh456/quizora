@@ -147,7 +147,9 @@ function Welcome({ onStart, category, setCategory }) {
           {categories.map((cat, i) => (
             <button
               key={cat}
-              onClick={() => setCategory(cat)}
+              onClick={() => {setCategory(cat);
+                onstart();
+              }}
               className={`category-card ${category === cat ? "category-active" : ""}`}
             >
               <span className={`category-icon cat-${i}`}>{["✳", "⌘", "JS", "▧", "⚛"][i]}</span>
